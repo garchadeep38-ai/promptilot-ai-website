@@ -4,7 +4,7 @@ Files:
 - index.html: complete responsive one-page website.
 
 Payhip integration:
-- Buy Now buttons currently link to https://payhip.com/buy?link=cZF2Fs
+- Buy Now buttons currently link to https://payhip.com/b/cZF2s
 - This uses the product key visible in the Payhip URL shared in the conversation.
 - Before publishing, open the link in a private/incognito browser and confirm it opens the correct product checkout.
 - Do not use a Payhip checkout redirect if you want the normal instant download page. Payhip automatically provides download access and emails the receipt/download link after successful payment.
