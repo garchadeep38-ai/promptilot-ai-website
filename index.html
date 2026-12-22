@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PromptPilot AI — practical AI prompts and digital toolkits for modern data analysts.">
+  <title>PromptPilot AI | Work Smarter. Get Better Results.</title>
+  <style>
+    :root{--green:#087a50;--deep:#063d2d;--mint:#b8ebd0;--pale:#f3fbf6;--ink:#142a20;--muted:#607368;--line:#dceee3}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:10}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;color:var(--deep);font-size:1.25rem;letter-spacing:-.5px}
+    .logo{width:42px;height:42px;border-radius:13px;background:var(--green);display:grid;place-items:center;color:white;font-size:22px}
+    .navlinks{display:flex;gap:27px;align-items:center;font-weight:650;font-size:.94rem}.navlinks a:hover{color:var(--green)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:white;padding:13px 22px;border-radius:12px;font-weight:750;border:1px solid var(--green);transition:.2s}
+    .btn:hover{background:var(--deep);transform:translateY(-1px)}.btn.outline{background:white;color:var(--green)}
+    .hero{background:radial-gradient(circle at 88% 18%,#d2f5df 0,transparent 30%),linear-gradient(120deg,#f4fcf7,#e6f8ed);padding:72px 0 64px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+    .eyebrow{display:inline-block;background:#d2f5df;color:var(--green);font-size:.82rem;font-weight:800;padding:7px 13px;border-radius:30px;letter-spacing:.4px}
+    h1{font-size:clamp(2.6rem,5vw,4.5rem);line-height:1.04;letter-spacing:-2px;color:var(--deep);margin:18px 0}
+    .lead{font-size:1.12rem;color:#50675b;max-width:570px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:27px}
+    .trust{display:flex;gap:18px;flex-wrap:wrap;color:#4c6758;font-size:.87rem;font-weight:650;margin-top:25px}
+    .book-scene{background:linear-gradient(145deg,#0a4a37,#062d24);border-radius:25px;min-height:390px;padding:34px;display:flex;align-items:center;justify-content:center;position:relative;box-shadow:0 24px 55px #073e2b2b}
+    .book{width:min(330px,90%);min-height:340px;background:linear-gradient(145deg,#07553d,#032d25);border:1px solid #55c99a;border-radius:9px 17px 17px 9px;box-shadow:18px 18px 0 #031e18,0 24px 35px #001b14aa;color:white;padding:27px 24px;position:relative}
+    .book:before{content:"";position:absolute;left:10px;top:0;bottom:0;width:3px;background:#69d9a7;opacity:.65}
+    .book-brand{font-size:.72rem;font-weight:800;color:#b8ebd0;letter-spacing:1px}.book h2{font-size:2rem;line-height:1.08;margin:25px 0 12px;letter-spacing:-1px}.book h2 span{color:#83e8b6}.book p{font-size:.82rem;color:#d6f4e3}
+    .chart{height:105px;background:#f5fff8;border-radius:10px;margin:22px 0 16px;padding:12px;display:flex;align-items:end;gap:9px}
+    .bar{flex:1;background:#49bd8b;border-radius:4px 4px 0 0}.bar:nth-child(2n){background:#087a50}.bar:nth-child(1){height:35%}.bar:nth-child(2){height:70%}.bar:nth-child(3){height:48%}.bar:nth-child(4){height:90%}.bar:nth-child(5){height:62%}.bar:nth-child(6){height:100%}
+    .chips{display:flex;gap:7px;flex-wrap:wrap}.chip{background:#c9f4dc;color:#07553d;border-radius:30px;padding:5px 10px;font-size:.65rem;font-weight:800}
+    section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 36px}.section-head h2{font-size:2.2rem;line-height:1.15;color:var(--deep);margin:0 0 12px;letter-spacing:-1px}.section-head p{color:var(--muted);margin:0}
+    .product{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:22px;padding:25px;box-shadow:0 14px 40px #123b2410}
+    .product-art{background:linear-gradient(145deg,#e4f8ec,#c7eed8);border-radius:17px;padding:24px;min-height:300px;display:grid;place-items:center}
+    .mini-book{background:linear-gradient(145deg,#07553d,#032d25);color:#fff;border-radius:8px;padding:25px;width:210px;min-height:245px;box-shadow:10px 12px 0 #8acaaa}
+    .mini-book strong{display:block;font-size:1.35rem;line-height:1.1;margin:20px 0}.mini-book small{color:#b8ebd0}
+    .product-info h3{font-size:1.8rem;color:var(--deep);line-height:1.2;margin:0 0 10px}.price{font-size:1.8rem;font-weight:850;color:var(--green);margin:14px 0}
+    .checks{padding:0;list-style:none;color:#50675b}.checks li{margin:9px 0}.checks li:before{content:"✓";color:var(--green);font-weight:900;margin-right:10px}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:var(--pale);border:1px solid var(--line);border-radius:17px;padding:23px}.feature .ico{font-size:1.6rem}.feature h3{color:var(--deep);margin:8px 0 5px}.feature p{color:var(--muted);margin:0;font-size:.94rem}
+    .about{background:var(--pale)}.aboutbox{max-width:760px;margin:auto;text-align:center}.aboutbox p{color:var(--muted)}
+    .faq{max-width:780px;margin:auto}.faq details{padding:18px 0;border-bottom:1px solid var(--line)}.faq summary{font-weight:750;color:var(--deep);cursor:pointer}.faq p{color:var(--muted);margin-bottom:0}
+    .cta{background:linear-gradient(120deg,#07553d,#087a50);color:white;border-radius:24px;padding:42px;text-align:center}.cta h2{font-size:2rem;margin:0 0 8px}.cta p{color:#d8f6e5}.cta .btn{background:white;color:var(--green);border-color:white}
+    footer{padding:30px 0;color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+    @media(max-width:780px){.nav{height:auto;padding:14px 0;flex-wrap:wrap}.navlinks{order:3;width:100%;justify-content:space-between;gap:10px;font-size:.86rem}.nav>.btn{padding:10px 14px}.hero{padding:48px 0}.hero-grid,.product{grid-template-columns:1fr}.book-scene{min-height:350px}.features{grid-template-columns:1fr}.product{padding:15px}section{padding:55px 0}.cta{padding:30px 20px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home"><span class="logo">↗</span><span>PromptPilot AI<small style="display:block;font-size:.65rem;font-weight:550;color:#698075;letter-spacing:.2px">Work Smarter. Get Better Results.</small></span></a>
+  <nav class="navlinks"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+  <a class="btn" href="#shop">Explore Toolkit</a>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><span class="eyebrow">AI-POWERED DIGITAL RESOURCES</span>
+    <h1>Work smarter.<br><span style="color:var(--green)">Grow with AI.</span></h1>
+    <p class="lead">Practical AI prompts and digital toolkits designed to help students, beginners and modern professionals learn faster and get better results.</p>
+    <div class="hero-actions"><a class="btn" href="#shop">Explore Products&nbsp; →</a><a class="btn outline" href="#about">Discover PromptPilot</a></div>
+    <div class="trust"><span>✓ Beginner friendly</span><span>✓ Instant digital access</span><span>✓ Practical resources</span></div>
+  </div>
+  <div class="book-scene"><div class="book"><div class="book-brand">▶ PROMPTPILOT AI <span style="float:right">VOL. 1</span></div><h2>THE AI DATA<br><span>ANALYST</span><br>TOOLKIT</h2><p>55+ Powerful AI Prompts, Practical Examples & Career Resources</p><div class="chart"><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i></div><div class="chips"><span class="chip">EXCEL</span><span class="chip">SQL</span><span class="chip">PYTHON</span><span class="chip">POWER BI</span></div></div></div>
+</div></section>
+
+<section id="shop"><div class="wrap"><div class="section-head"><h2>Featured digital toolkit</h2><p>A practical resource to support your data analytics learning journey.</p></div>
+  <div class="product"><div class="product-art"><div class="mini-book"><small>▶ PROMPTPILOT AI · VOLUME 1</small><strong>THE AI DATA<br><span style="color:#83e8b6">ANALYST</span><br>TOOLKIT</strong><small>55+ prompts & practical resources</small><div class="chart"><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i><i class="bar"></i></div></div></div>
+    <div class="product-info"><span class="eyebrow">DIGITAL DOWNLOAD</span><h3>The AI Data Analyst Toolkit – Volume 1</h3><p style="color:var(--muted)">55+ powerful AI prompts to help you work smarter as a data analyst, with practical resources for Excel, SQL, Python and Power BI.</p>
+      <ul class="checks"><li>55+ data analytics prompts</li><li>Practical examples and learning support</li><li>Career and interview preparation resources</li><li>Instant PDF download after successful checkout</li></ul>
+      <div class="price">$7.00</div>
+      <a class="btn" style="width:100%" href="https://payhip.com/buy?link=cZF2Fs" target="_blank" rel="noopener">Buy Now – Secure Checkout&nbsp; →</a>
+      <p style="font-size:.78rem;color:#718278;margin-top:10px">Secure checkout and file delivery are handled by Payhip.</p>
+    </div>
+  </div>
+</div></section>
+
+<section style="background:#fff"><div class="wrap"><div class="section-head"><h2>Why PromptPilot AI?</h2><p>Useful digital resources, presented simply.</p></div><div class="features">
+  <article class="feature"><div class="ico">⚡</div><h3>Save time</h3><p>Start with ready-to-use prompts instead of a blank page.</p></article>
+  <article class="feature"><div class="ico">📊</div><h3>Learn practically</h3><p>Explore resources connected to real data analytics workflows.</p></article>
+  <article class="feature"><div class="ico">🌱</div><h3>Grow your skills</h3><p>Build confidence as you learn and practise with AI tools.</p></article>
+</div></div></section>
+
+<section class="about" id="about"><div class="wrap aboutbox"><span class="eyebrow">ABOUT US</span><h2 style="font-size:2.2rem;color:var(--deep)">Learn smarter. Work faster. Grow better.</h2><p>PromptPilot AI creates practical AI-powered digital resources for students, beginners and professionals. Our goal is to make AI easier to use in learning, productivity and data analytics.</p></div></section>
+
+<section id="faq"><div class="wrap"><div class="section-head"><h2>Frequently asked questions</h2><p>What to expect when you purchase a digital toolkit.</p></div><div class="faq">
+  <details><summary>How do I receive my product?</summary><p>After successful payment through Payhip, you will be taken to the download page. Payhip also emails a receipt containing your download link.</p></details>
+  <details><summary>Is this a physical book?</summary><p>No. This is a digital product. No physical item will be shipped.</p></details>
+  <details><summary>What payment methods can I use?</summary><p>Available payment methods are shown securely on the Payhip checkout page and depend on the seller's payment setup and your location.</p></details>
+  <details><summary>Who is this toolkit for?</summary><p>It is intended for students, beginners and people developing data analytics skills. Please review the product description before purchasing.</p></details>
+</div></div></section>
+
+<section><div class="wrap"><div class="cta"><h2>Ready to work smarter with AI?</h2><p>Explore the AI Data Analyst Toolkit from PromptPilot AI.</p><a class="btn" href="https://payhip.com/buy?link=cZF2Fs" target="_blank" rel="noopener">Get the Toolkit – $7.00</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span><strong style="color:var(--deep)">PromptPilot AI</strong> · Work Smarter. Get Better Results.</span><span><a href="#about">About</a> &nbsp;·&nbsp; <a href="#faq">FAQ</a> &nbsp;·&nbsp; <a href="https://payhip.com/b/cZF2Fs" target="_blank" rel="noopener">Product & Support</a></span><span>© <span id="year"></span> PromptPilot AI</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
