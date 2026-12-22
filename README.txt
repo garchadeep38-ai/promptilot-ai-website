@@ -3,11 +3,11 @@ PROMPTPILOT AI WEBSITE
 Files:
 - index.html: complete responsive one-page website.
 
-Payhip integration:
-- Buy Now buttons currently link to https://payhip.com/b/cZF2s
-- This uses the product key visible in the Payhip URL shared in the conversation.
+OwnStreet integration:
+- Buy Now buttons currently link to https://ownstreet.in/deeps
+- This uses the product key visible in the OwnStreet URL shared in the conversation.
 - Before publishing, open the link in a private/incognito browser and confirm it opens the correct product checkout.
-- Do not use a Payhip checkout redirect if you want the normal instant download page. Payhip automatically provides download access and emails the receipt/download link after successful payment.
+- Do not use a OwnStreet checkout redirect if you want the normal instant download page. OwnStreet automatically provides download access and emails the receipt/download link after successful payment.
 
 Free hosting with GitHub Pages:
 1. Sign in at https://github.com
@@ -22,6 +22,6 @@ Free hosting with GitHub Pages:
 Notes:
 - Replace YOUR-GITHUB-USERNAME with your actual GitHub username.
 - GitHub Pages free hosting requires a public repository.
-- This is a static front-end website. Payments and protected PDF delivery remain on Payhip.
+- This is a static front-end website. Payments and protected PDF delivery remain on OwnStreet.
 - Do not upload the paid PDF into this public GitHub repository.
-- The current page uses the product title, price and product key visible in the user's screenshot. Verify all three in Payhip before launch.
+- The current page uses the product title, price and product key visible in the user's screenshot. Verify all three in OwnStreet before launch.
